@@ -171,6 +171,16 @@
     .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
     .chip { font: 500 12px/1 var(--mono); color: #ffffffb0; padding: 7px 10px; border-radius: 99px; background: #ffffff0d; box-shadow: inset 0 0 0 1px #ffffff1a; }
     .names, .num { display: none; }
+    .links { display: flex; gap: 20px; margin-top: 16px; font-size: 15px; font-weight: 540; }
+    .links a { color: var(--dim); transition: color .2s; }
+    .links a:hover { color: #fff; }
+
+    /* ---------- more ---------- */
+    .more { padding: 14svh var(--edge) 0; }
+    .more ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 40px; }
+    .more li { padding: 20px 0; border-top: 1px solid var(--line); }
+    .more b { display: block; font-size: 19px; font-weight: 600; letter-spacing: -0.02em; }
+    .more span { display: block; color: var(--dim); font-size: 15px; margin-top: 4px; line-height: 1.45; }
 
     @media (min-width: 960px) {
       .js .work { padding: 0; }
@@ -331,12 +341,13 @@
               <span class="n">01</span>
               <h3>JAGUAR</h3>
               <p class="tagline">Hull geometry and structure, solved in the browser.</p>
-              <p class="desc">Parametric concrete-canoe hull and structural optimization suite for the UVA Concrete Canoe Team, ported from Python/PyQt6 to Rust and compiled to WebAssembly.</p>
+              <p class="desc">A team-built parametric hull and structural optimization suite for UVA Concrete Canoe, ported from Python/PyQt6 to Rust and compiled to WebAssembly.</p>
               <ul>
                 <li>LRFD safety factors, transformed moment of inertia, multi-zone pours.</li>
                 <li>Michlet/Godzilla coupling for skin-friction vs. wave-drag trade-offs.</li>
               </ul>
               <div class="chips"><span class="chip">Rust</span><span class="chip">WebAssembly</span><span class="chip">Python</span><span class="chip">Hydrodynamics</span></div>
+              <div class="links"><a href="https://joshuamarkle.github.io/jaguar/" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/JoshuaMarkle/jaguar" target="_blank" rel="noopener">Source ↗</a></div>
             </article>
 
             <article id="canoe" data-num="10th">
@@ -380,6 +391,16 @@
       </div>
     </section>
 
+    <!-- ===== More ===== -->
+    <section class="more" aria-labelledby="more-h">
+      <h2 class="kicker" id="more-h">Also built</h2>
+      <ul>
+        <li data-rise><b>Model rocket</b><span>Lead designer and simulator for a rocket on a 1/2A6-2 motor. Placed 2nd overall.</span></li>
+        <li data-rise><b>Drone filter attachment</b><span>Lead designer of a removable camera filter mount, taken from client requirements to a manufacturable prototype.</span></li>
+        <li data-rise><b>Quasar research</b><span>Studied how O<sub>3</sub> distributions relate to dark matter concentrations in quasars, mentored by Dr. David Gilman, formerly of NASA Langley.</span></li>
+      </ul>
+    </section>
+
     <!-- ===== Numbers ===== -->
     <section class="stats" aria-labelledby="stats-h">
       <h2 class="kicker" id="stats-h">By the numbers</h2>
@@ -407,15 +428,15 @@
       <div class="stack-grid">
         <div class="pane glass" data-rise>
           <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg>CAD &amp; Manufacturing</h3>
-          <div class="chips"><span class="chip">SolidWorks</span><span class="chip">Fusion 360</span><span class="chip">Onshape</span><span class="chip">FreeCAD</span><span class="chip">Blender</span><span class="chip">Bambu P1S / H2D</span><span class="chip">Prusa MK4 / XL</span><span class="chip">Formech 450DT</span></div>
+          <div class="chips"><span class="chip">SolidWorks</span><span class="chip">SolidWorks Visualize</span><span class="chip">Fusion 360</span><span class="chip">Onshape</span><span class="chip">FreeCAD</span><span class="chip">Blender</span><span class="chip">Bambu P1S / H2D</span><span class="chip">Prusa MK4 / XL</span><span class="chip">Formech 450DT</span></div>
         </div>
         <div class="pane glass" data-rise>
           <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c3-6 7-6 10 0s7 6 10 0"/><path d="M2 18c3-4 7-4 10 0s7 4 10 0" opacity=".5"/><path d="M2 6c3-4 7-4 10 0s7 4 10 0" opacity=".5"/></svg>Simulation &amp; Analysis</h3>
-          <div class="chips"><span class="chip">Ansys Fluent</span><span class="chip">OpenFOAM</span><span class="chip">HyperWorks / OptiStruct</span><span class="chip">Michlet / Godzilla</span><span class="chip">MAXSURF</span><span class="chip">DELFTship</span><span class="chip">PolyCAD</span><span class="chip">ParaView</span><span class="chip">Granta EduPack</span></div>
+          <div class="chips"><span class="chip">Ansys Fluent</span><span class="chip">OpenFOAM</span><span class="chip">HyperWorks / OptiStruct</span><span class="chip">Michlet / Godzilla</span><span class="chip">MAXSURF</span><span class="chip">DELFTship</span><span class="chip">PolyCAD</span><span class="chip">ParaView</span><span class="chip">Granta EduPack</span><span class="chip">OpenRocket</span><span class="chip">Grizli</span></div>
         </div>
         <div class="pane glass" data-rise>
           <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg>Programming &amp; Tools</h3>
-          <div class="chips"><span class="chip">Python</span><span class="chip">NumPy / SciPy</span><span class="chip">Pandas</span><span class="chip">SymPy</span><span class="chip">CoolProp</span><span class="chip">Rust</span><span class="chip">MATLAB</span><span class="chip">C</span><span class="chip">LaTeX</span><span class="chip">Git</span><span class="chip">Linux / WSL2</span><span class="chip">Cloudflare Workers</span></div>
+          <div class="chips"><span class="chip">Python</span><span class="chip">NumPy / SciPy</span><span class="chip">Pandas</span><span class="chip">SymPy</span><span class="chip">CoolProp</span><span class="chip">Rust</span><span class="chip">MATLAB</span><span class="chip">C / C++</span><span class="chip">R</span><span class="chip">LaTeX</span><span class="chip">Git</span><span class="chip">Linux / WSL2</span><span class="chip">Cloudflare Workers</span></div>
         </div>
       </div>
     </section>
@@ -426,8 +447,13 @@
       <ol class="rows">
         <li class="row" data-rise>
           <span class="t">Hull Captain &amp; Rower, UVA Concrete Canoe</span>
-          <span class="when">2025 – now</span>
+          <span class="when">2024 – now</span>
           <span class="d">I lead hull design, CFD and hydrodynamic optimization, mix testing, and fabrication for ASCE competitions, and race in the 2-, 3-, and 4-person events.</span>
+        </li>
+        <li class="row" data-rise>
+          <span class="t">Chassis Member, UVA Solar Car</span>
+          <span class="when">2024 – now</span>
+          <span class="d">Mechanics, welding, FEA, and system integration for the design and build of a competition solar car.</span>
         </li>
         <li class="row" data-rise>
           <span class="t">B.S. Aerospace &amp; Mechanical Engineering, University of Virginia</span>
@@ -442,7 +468,12 @@
         <li class="row" data-rise>
           <span class="t">Governor's School for Science &amp; Technology</span>
           <span class="when">High school</span>
-          <span class="d">STEM-focused curriculum. Eagle Scout, Troop 103.</span>
+          <span class="d">STEM-focused curriculum. Eagle Scout, Troop 103, and Order of the Arrow.</span>
+        </li>
+        <li class="row" data-rise>
+          <span class="t">Certified SOLIDWORKS Associate (CSWA)</span>
+          <span class="when">Apr 2025</span>
+          <span class="d">Dassault Systèmes CAD design certification.</span>
         </li>
       </ol>
     </section>
@@ -461,7 +492,7 @@
         <a class="pill glass" href="https://github.com/JamesGrappe" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub
         </a>
-        <a class="pill glass" href="https://www.linkedin.com/" target="_blank" rel="noopener">
+        <a class="pill glass" href="https://www.linkedin.com/in/jamesgrappe" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn
         </a>
       </div>
@@ -474,7 +505,7 @@
     <nav aria-label="Footer">
       <a href="mailto:jgextramail123@gmail.com">Email</a>
       <a href="https://github.com/JamesGrappe" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/jamesgrappe" target="_blank" rel="noopener">LinkedIn</a>
     </nav>
   </footer>
 
